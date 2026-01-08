@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Optional: better default font rendering */
+html, body {
+  margin: 0;
+  padding: 0;
+}
